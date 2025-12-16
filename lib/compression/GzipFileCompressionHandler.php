@@ -11,7 +11,7 @@
  * YOU ARE NOT AUTHORIZED TO MODIFY OR REMOVE ANY PART OF THIS NOTICE!
  */
 
-include_once get_lib("compression.IFileCompressionHandler");
+include_once __DIR__ . "/IFileCompressionHandler.php";
 
 class GzipFileCompressionHandler implements IFileCompressionHandler  {
 	protected $file_pointer = null;

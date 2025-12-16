@@ -25,7 +25,7 @@ class FileCompressionFactory {
 	
 	public static function isValid($class_prefix) {
 		$class_name = "{$class_prefix}FileCompressionHandler";
-		$file_path = get_lib("compression.{$class_name}");
+		$file_path = __DIR__ . "/{$class_name}.php";
 		
 		if (file_exists($file_path)) {
 			include_once $file_path;
