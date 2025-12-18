@@ -1,7 +1,7 @@
 # PHP Compression Lib
 
 > Original Repos:   
-> - PHP Compression Lib: https://github.com/a19836/phpcompressionlib/   
+> - PHP Compression Lib: https://github.com/a19836/php-compression-lib/   
 > - Bloxtor: https://github.com/a19836/bloxtor/
 
 ## Overview
